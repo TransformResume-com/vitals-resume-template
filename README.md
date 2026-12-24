@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for public health officers, field epidemiologists and programme managers. Education sits above in a plain table, then roles and field programmes hang on a thin timeline with a programme reach line for each role (districts, people covered, coverage rise). Bronze headings in a classic serif over a clean sans body, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for public health officers, field epidemiologists and programme managers.
+
+## Keywords
+
+Vitals resume template, Vitals resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
